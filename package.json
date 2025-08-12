@@ -4,10 +4,10 @@
   "description": "A modern web platform for micro anime stories with 120 FPS smooth animations",
   "main": "public/index.html",
   "scripts": {
-    "dev": "npx serve public",
-    "build": "npm run build:css",
-    "build:css": "tailwindcss -i ./src/styles/input.css -o ./public/css/tailwind.css --watch",
-    "start": "npm run dev"
+    "dev": "node init && npx serve public",
+    "build": "node init && npm run build:css",
+    "build:css": "node init && tailwindcss -i ./src/styles/input.css -o ./public/css/tailwind.css --watch",
+    "start": "node init && npm run dev"
   },
   "keywords": [
     "anime",
